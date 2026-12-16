@@ -1,6 +1,6 @@
 import pyperclip
 
-excel = excel = pyperclip.paste()
+excel = pyperclip.paste()
 
 
 result = "["
